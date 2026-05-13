@@ -1,0 +1,31 @@
+{% extends 'base.html' %}
+{% load static %}
+
+
+{% block title %}Lista de Alunos{% endblock %}
+
+{% block content %}
+    <div style="display: flex; justify-content: space-between; align-items: center;">
+        <h1>Alunos Cadastrados</h1>
+        <a href="/alunos/novo/" class="btn">Novo Aluno</a>
+    </div>
+
+    <table>
+        <thead>
+            <tr>
+                <th>Nome</th>
+                <th>Ações</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>João Silva</td>
+                <td><a href="/alunos/1/" class="btn btn-ver">Ver</a></td>
+            </tr>
+            <tr>
+                <td>Maria Souza</td>
+                <td><a href="/alunos/2/" class="btn btn-ver">Ver</a></td>
+            </tr>
+        </tbody>
+    </table>
+{% endblock %}

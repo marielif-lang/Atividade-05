@@ -1,0 +1,13 @@
+{% extends 'base.html' %}
+{% load static %}
+
+
+{% block content %}
+    <h1>Cadastrar Aluno</h1>
+    <form style="display: flex; flex-direction: column; gap: 15px; max-width: 300px;">
+        <input type="text" placeholder="Nome do Aluno">
+        <input type="text" placeholder="Matrícula">
+        <input type="text" placeholder="Curso">
+        <button type="button" class="btn">Cadastrar</button>
+    </form>
+{% endblock %}
